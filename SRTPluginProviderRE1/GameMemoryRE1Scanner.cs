@@ -95,6 +95,13 @@ namespace SRTPluginProviderRE1
         {
             switch (version)
             {
+                case GameVersion.WW_20260817_1:
+                    {
+                        pointerGameState = 0x008F2F28;
+                        pointerAddressHP = 0x00959380;
+                        return true;
+                    }
+
                 case GameVersion.WW_20250205_1:
                 case GameVersion.WW_20230801_1:
                 case GameVersion.WW_20181019_1:
