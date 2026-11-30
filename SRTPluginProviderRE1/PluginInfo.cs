@@ -9,9 +9,9 @@ namespace SRTPluginProviderRE1
 
         public string Description => "A game memory provider plugin for Resident Evil 1 (2002).";
 
-        public string Author => "Squirrelies";
+        public string Author => "Squirrelies, VideoGameRoulette, CursedToast";
 
-        public Uri MoreInfoURL => new Uri("https://github.com/Squirrelies/SRTPluginProviderRE1");
+        public Uri MoreInfoURL => new Uri("https://github.com/SpeedrunTooling/SRTPluginProviderRE1");
 
         public int VersionMajor => assemblyFileVersion.ProductMajorPart;
 
